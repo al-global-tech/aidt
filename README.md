@@ -6,7 +6,7 @@ A curated directory of AI tools for UI/UX design, prototyping, branding and grap
 
 - [AI Design Plugins (1)](#ai-design-plugins)
 - [Design-to-Code (4)](#design-to-code)
-- [Graphic & Brand Design (8)](#graphic--brand-design)
+- [Graphic & Brand Design (9)](#graphic--brand-design)
 - [Logo Generators (2)](#logo-generators)
 - [Prototyping (3)](#prototyping)
 - [UI Generation (5)](#ui-generation)
@@ -28,6 +28,7 @@ A curated directory of AI tools for UI/UX design, prototyping, branding and grap
 - [Adobe Express](https://www.adobe.com/express) - An AI-powered graphic design tool for creating social media graphics, flyers, and videos. It includes templates and generative features. ([Read more](/details/adobe-express.md)) `AI-Powered` `Freemium` `Graphic Design`
 - [Adobe Firefly](https://firefly.adobe.com/) - Adobe's generative AI model for creating images, vectors, and text effects. It integrates with Creative Cloud applications. ([Read more](/details/adobe-firefly.md)) `AI-Powered` `Freemium` `API` `Adobe`
 - [Canva Magic Studio](https://www.canva.com/) - A suite of AI tools integrated into Canva for graphic design, image editing, and content generation. It supports teams and individuals. ([Read more](/details/canva-magic-studio.md)) `AI-Powered` `Freemium` `Graphic Design`
+- [Carousel Studio](https://carousel-studio.richexplorer.com/) - Desktop app that researches a topic, writes slide copy and lays it out as an Instagram carousel in your own brand colours and fonts, plus a matching short vertical reel and caption. Runs on Mac and Windows with your own AI key. ([Read more](/details/carousel-studio.md)) `AI-Powered` `Graphic Design`
 - [Khroma](https://khroma.co/) - An AI color palette generator that learns user preferences to create combinations. It is designed for designers seeking color inspiration. ([Read more](/details/khroma.md)) `AI-Powered` `Free` `Color Palette`
 - [Microsoft Designer](https://designer.microsoft.com/) - An AI graphic design app for creating social media posts, invitations, and marketing materials. It integrates with Microsoft 365. ([Read more](/details/microsoft-designer.md)) `AI-Powered` `Freemium` `Microsoft`
 - [Midjourney](https://www.midjourney.com/) - An AI image generation service accessed via Discord. It is used for creating graphics, concept art, and visual assets. ([Read more](/details/midjourney.md)) `AI-Powered` `Paid` `Image Generation`
