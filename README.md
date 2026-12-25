@@ -6,7 +6,7 @@ A curated directory of AI tools for UI/UX design, prototyping, branding and grap
 
 - [AI Design Plugins (1)](#ai-design-plugins)
 - [Design-to-Code (4)](#design-to-code)
-- [Graphic & Brand Design (9)](#graphic--brand-design)
+- [Graphic & Brand Design (10)](#graphic--brand-design)
 - [Logo Generators (2)](#logo-generators)
 - [Prototyping (3)](#prototyping)
 - [UI Generation (5)](#ui-generation)
@@ -31,6 +31,7 @@ A curated directory of AI tools for UI/UX design, prototyping, branding and grap
 - [Carousel Studio](https://carousel-studio.richexplorer.com/) - Desktop app that researches a topic, writes slide copy and lays it out as an Instagram carousel in your own brand colours and fonts, plus a matching short vertical reel and caption. Runs on Mac and Windows with your own AI key. ([Read more](/details/carousel-studio.md)) `AI-Powered` `Graphic Design`
 - [Khroma](https://khroma.co/) - An AI color palette generator that learns user preferences to create combinations. It is designed for designers seeking color inspiration. ([Read more](/details/khroma.md)) `AI-Powered` `Free` `Color Palette`
 - [Microsoft Designer](https://designer.microsoft.com/) - An AI graphic design app for creating social media posts, invitations, and marketing materials. It integrates with Microsoft 365. ([Read more](/details/microsoft-designer.md)) `AI-Powered` `Freemium` `Microsoft`
+- [MartLLM](https://martllm.com/) - A hosted marketplace with one API and an MCP server for chat, image, video, speech and music models. It quotes the price of a specific generation before running it, so a designer can price an image or a video clip without committing. ([Read more](/details/martllm.md)) `AI-Powered` `Paid` `API` `Image Generation`
 - [Midjourney](https://www.midjourney.com/) - An AI image generation service accessed via Discord. It is used for creating graphics, concept art, and visual assets. ([Read more](/details/midjourney.md)) `AI-Powered` `Paid` `Image Generation`
 - [Recraft](https://recraft.ai/) - An AI art generator for creating vector art, icons, and illustrations. It offers tools for professional graphic design workflows. ([Read more](/details/recraft.md)) `AI-Powered` `Freemium` `Vector Art`
 - [Stable Diffusion](https://stability.ai/) - An open-source text-to-image model for generating graphics and art. It can be self-hosted or used via API. ([Read more](/details/stable-diffusion.md)) `Open Source` `Self-Hosted` `API` `Image Generation`
